@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>জওহরচাঁন্দা দারুন নাজাত নূরানী মাদ্রাসা - ফলাফল</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f0f7f2;
+            color: #1a2e22;
+            line-height: 1.6;
+        }
+        .header {
+            background: linear-gradient(135deg, #0b6623, #147a30);
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .header h1 {
+            font-size: 24px;
+            margin-bottom: 6px;
+            letter-spacing: 0.5px;
+        }
+        .header p {
+            font-size: 14px;
+            opacity: 0.95;
+            margin-bottom: 3px;
+        }
+        .header .contact {
+            font-size: 13px;
+            margin-top: 8px;
+            background: rgba(255,255,255,0.15);
+            display: inline-block;
+            padding: 4px 14px;
+            border-radius: 20px;
+        }
+        .nav-bar {
+            background-color: #084c1a;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 500px;
+            margin: 25px auto;
+            padding: 0 15px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border-top: 5px solid #0b6623;
+        }
+        .card-title {
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            color: #0b6623;
+            margin-bottom: 20px;
+            border-bottom: 1px dashed #ccc;
+            padding-bottom: 10px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+            font-size: 14px;
+            color: #2c4c3b;
+        }
+        .form-group select,
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1.5px solid #b8d5c2;
+            border-radius: 6px;
+            font-size: 15px;
+            background-color: #f9fcfa;
+            outline: none;
+        }
+        .form-group select:focus,
+        .form-group input:focus {
+            border-color: #0b6623;
+            background-color: #ffffff;
+        }
+        .btn-submit {
+            width: 100%;
+            padding: 13px;
+            background-color: #0b6623;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: background 0.3s;
+        }
+        .btn-submit:hover {
+            background-color: #084c1a;
+        }
+        #resultBox {
+            display: none;
+            margin-top: 20px;
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border: 1px solid #cce3d4;
+        }
+        .result-header {
+            text-align: center;
+            color: #0b6623;
+            font-size: 17px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #0b6623;
+            padding-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+        }
+        table td, table th {
+            border: 1px solid #d4e5da;
+            padding: 9px 10px;
+            font-size: 14px;
+            text-align: left;
+        }
+        table th {
+            background-color: #e8f5ec;
+            color: #0b6623;
+            width: 40%;
+        }
+        .status-pass {
+            color: #0b6623;
+            font-weight: bold;
+        }
+        .status-fail {
+            color: #c62828;
+            font-weight: bold;
+        }
+        .error-msg {
+            color: #c62828;
+            text-align: center;
+            font-weight: bold;
+            padding: 10px;
+        }
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #556b5d;
+            margin: 30px 0 20px;
+            padding: 0 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>জওহরচাঁন্দা দারুন নাজাত নূরানী মাদ্রাসা</h1>
+        <p>স্থাপিত: ২০২৪ খ্রিষ্টাব্দ</p>
+        <p>জওহরচাঁন্দা কেন্দ্রীয় জামে মসজিদ সংলগ্ন, আশুলিয়া, সাভার, ঢাকা-১৩৪১</p>
+        <div class="contact">অফিস: 01300-915970, 01736-311433</div>
+    </div>
+
+    <div class="nav-bar">
+        অনলাইন পরীক্ষার ফলাফল পোর্টাল - ২০২৬
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <div class="card-title">শিক্ষার্থীর ফলাফল অনুসন্ধান করুন</div>
+            
+            <div class="form-group">
+                <label for="department">বিভাগ / শ্রেণি নির্বাচন করুন</label>
+                <select id="department">
+                    <option value="">-- বিভাগ সিলেক্ট করুন --</option>
+                    <option value="নূরানী মক্তব">নূরানী মক্তব</option>
+                    <option value="ইসলামি কিন্ডার গার্টেন">ইসলামি কিন্ডার গার্টেন (শিশু-৫ম)</option>
+                    <option value="নাজেরা বিভাগ">নাজেরা বিভাগ</option>
+                    <option value="হিফজ বিভাগ">হিফজ বিভাগ</option>
+                    <option value="কিতাব বিভাগ">কিতাব বিভাগ</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="roll">রোল / রেজিস্ট্রেশন নম্বর</label>
+                <input type="text" id="roll" placeholder="যেমন: 101 বা 201">
+            </div>
+
+            <button class="btn-submit" onclick="checkResult()">ফলাফল দেখুন (Submit)</button>
+        </div>
+
+        <div id="resultBox"></div>
+    </div>
+
+    <div class="footer">
+        প্রতিষ্ঠাতা ও মুহতামিম: হযরত মাওলানা নূরে আলম (আশরাফ) <br>
+        © ২০২৬ জওহরচাঁন্দা দারুন নাজাত নূরানী মাদ্রাসা
+    </div>
+
+    <script>
+        const sampleResults = [
+            {
+                roll: "101",
+                department: "ইসলামি কিন্ডার গার্টেন",
+                className: "পঞ্চম শ্রেণি",
+                name: "মোঃ আব্দুল্লাহ",
+                father: "মোঃ করিম উল্লাহ",
+                marks: "৪০০ / ৫০০",
+                gpa: "5.00 (A+)",
+                status: "Passed"
+            },
+            {
+                roll: "201",
+                department: "হিফজ বিভাগ",
+                className: "হিফজুল কুরআন",
+                name: "মোঃ ইয়াসিন",
+                father: "মোঃ রফিকুল ইসলাম",
+                marks: "৯৫ / ১০০ (১০ পারা)",
+                gpa: "A+",
+                status: "Passed"
+            },
+            {
+                roll: "301",
+                department: "নূরানী মক্তব",
+                className: "তৃতীয় জামাত",
+                name: "মোসাঃ আয়েশা",
+                father: "মোঃ সাইফুল ইসলাম",
+                marks: "৪১০ / ৫০০",
+                gpa: "5.00 (A+)",
+                status: "Passed"
+            }
+        ];
+
+        function checkResult() {
+            const dept = document.getElementById("department").value;
+            const roll = document.getElementById("roll").value.trim();
+            const resultBox = document.getElementById("resultBox");
+
+            if (!dept || !roll) {
+                resultBox.style.display = "block";
+                resultBox.innerHTML = `<div class="error-msg">অনুগ্রহ করে বিভাগ এবং রোল নম্বর সঠিকভাবে দিন।</div>`;
+                return;
+            }
+
+            const student = sampleResults.find(s => s.roll === roll && s.department === dept);
+
+            resultBox.style.display = "block";
+            if (student) {
+                const statusClass = student.status === "Passed" ? "status-pass" : "status-fail";
+                const statusText = student.status === "Passed" ? "উত্তীর্ণ (Passed)" : "অনুত্তীর্ণ (Failed)";
+
+                resultBox.innerHTML = `
+                    <div class="result-header">শিক্ষার্থীর মার্কশিট</div>
+                    <table>
+                        <tr><th>নাম</th><td>${student.name}</td></tr>
+                        <tr><th>পিতার নাম</th><td>${student.father}</td></tr>
+                        <tr><th>রোল নম্বর</th><td>${student.roll}</td></tr>
+                        <tr><th>বিভাগ</th><td>${student.department}</td></tr>
+                        <tr><th>শ্রেণি</th><td>${student.className}</td></tr>
+                        <tr><th>মোট নম্বর</th><td>${student.marks}</td></tr>
+                        <tr><th>গ্রেড / জিপিএ</th><td>${student.gpa}</td></tr>
+                        <tr><th>ফলাফল</th><td class="${statusClass}">${statusText}</td></tr>
+                    </table>
+                `;
+            } else {
+                resultBox.innerHTML = `<div class="error-msg">দুঃখিত! এই বিভাগ ও রোল নম্বরের কোনো ফলাফল পাওয়া যায়নি।<br><small style="color:#555;">(টেস্ট করতে: বিভাগ 'ইসলামি কিন্ডার গার্টেন', রোল '101' দিয়ে দেখুন)</small></div>`;
+            }
+        }
+    </script>
+
+</body>
+  </html>
+  
